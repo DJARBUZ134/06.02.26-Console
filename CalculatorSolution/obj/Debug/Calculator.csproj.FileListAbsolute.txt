@@ -1,0 +1,9 @@
+C:\Users\vsamk104\Documents\ИСП-303\Бортнов\06.02.26 Console\CalculatorSolution\bin\Debug\CalculatorSolution.exe.config
+C:\Users\vsamk104\Documents\ИСП-303\Бортнов\06.02.26 Console\CalculatorSolution\bin\Debug\CalculatorSolution.exe
+C:\Users\vsamk104\Documents\ИСП-303\Бортнов\06.02.26 Console\CalculatorSolution\bin\Debug\CalculatorSolution.pdb
+C:\Users\vsamk104\Documents\ИСП-303\Бортнов\06.02.26 Console\CalculatorSolution\obj\Debug\Calculator.csprojAssemblyReference.cache
+C:\Users\vsamk104\Documents\ИСП-303\Бортнов\06.02.26 Console\CalculatorSolution\obj\Debug\Calculator.csproj.CoreCompileInputs.cache
+C:\Users\vsamk104\Documents\ИСП-303\Бортнов\06.02.26 Console\CalculatorSolution\obj\Debug\CalculatorSolution.exe
+C:\Users\vsamk104\Documents\ИСП-303\Бортнов\06.02.26 Console\CalculatorSolution\obj\Debug\CalculatorSolution.pdb
+C:\Users\vsamk104\Documents\ИСП-303\Бортнов\06.02.26 Console\CalculatorSolution\bin\Debug\Microsoft.VisualStudio.QualityTools.UnitTestFramework.dll
+C:\Users\vsamk104\Documents\ИСП-303\Бортнов\06.02.26 Console\CalculatorSolution\obj\Debug\Calculator.csproj.CopyComplete

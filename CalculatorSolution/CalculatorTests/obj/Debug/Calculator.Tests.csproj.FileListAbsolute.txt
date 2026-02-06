@@ -1,0 +1,2 @@
+C:\Users\tasik\OneDrive\Документы\00_РАБОТА\Проекты\CalculatorSolution\Calculator.Tests\obj\Debug\Calculator.Tests.csproj.AssemblyReference.cache
+C:\Users\tasik\OneDrive\Документы\00_РАБОТА\Проекты\CalculatorSolution\Calculator.Tests\obj\Debug\Calculator.Tests.csproj.CoreCompileInputs.cache
